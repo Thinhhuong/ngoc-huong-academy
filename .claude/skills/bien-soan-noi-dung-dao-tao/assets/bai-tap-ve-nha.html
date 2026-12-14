@@ -1,0 +1,83 @@
+<!doctype html><html lang="vi"><head><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1560px;overflow:hidden;font-family:Montserrat,sans-serif;color:#1D1210;background:#FFFDFA;position:relative}
+.top{position:absolute;left:0;right:0;top:0;height:300px;background:radial-gradient(ellipse at 50% 40%,#C40202 0%,#8A0001 55%,#490101 100%);text-align:center;color:#fff;overflow:hidden}
+.top:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:2px solid rgba(255,210,63,.3)}
+.top:after{content:"";position:absolute;left:-90px;bottom:-160px;width:360px;height:360px;border-radius:50%;border:2px solid rgba(255,210,63,.2)}
+.brand{padding-top:40px;color:#FFD23F;letter-spacing:9px;font-weight:700;font-size:24px}
+.wave{display:flex;justify-content:center;gap:7px;align-items:center;margin:10px 0 4px;height:36px}
+.wave i{display:block;width:6px;background:#FFD23F;border-radius:3px;opacity:.85}
+h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:84px;line-height:1.05}
+h1 i{color:#FFD23F}
+.sub{margin-top:10px;font-size:26px;color:#F6E4DC;font-weight:600}
+.wrap{position:absolute;left:60px;right:60px;top:322px}
+.card{background:#fff;border:2px solid #EAD9D2;border-radius:26px;padding:22px 32px 18px;margin-bottom:22px;box-shadow:0 10px 26px rgba(73,1,1,.06)}
+.ch{display:flex;align-items:center;gap:18px;margin-bottom:10px}
+.num{flex:none;width:70px;height:70px;border-radius:18px;background:#A00000;color:#FFD23F;font-family:Montserrat,sans-serif;font-weight:800;font-size:22px;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.num b{font-size:34px}
+.ch h2{font-family:Montserrat,sans-serif;font-size:40px;color:#A00000;line-height:1.1}
+.ch small{display:block;font-family:Montserrat,sans-serif;font-size:20px;color:#8a7b76;font-weight:700;letter-spacing:2px}
+ul{list-style:none}
+li{position:relative;padding-left:40px;font-size:26px;line-height:1.45;margin:12px 0;font-weight:600}
+li:before{content:"🎥";position:absolute;left:0;top:0;font-size:24px}
+li.br:before{content:"🌬️"}
+li span{display:block;font-weight:500;color:#5E4E49;font-size:22px}
+li em{font-style:italic;color:#A00000}
+.note{background:#FFF6DC;border-left:8px solid #FFD23F;border-radius:14px;padding:12px 18px;font-size:21px;line-height:1.4;color:#5E4E49;margin-top:10px}
+.note b{color:#A00000}
+.quote{position:absolute;left:0;right:0;bottom:142px;text-align:center;font-family:Montserrat,sans-serif;font-style:italic;font-weight:700;font-size:32px;color:#A00000}
+.quote span{color:#C8A000}
+.tb{position:absolute;left:60px;right:60px;bottom:122px;background:linear-gradient(135deg,#FFF6DC,#FFEFC2);border:2px solid #FFD23F;border-radius:26px;padding:20px 30px}
+.tbh{font-weight:700;color:#A00000;letter-spacing:2px;font-size:24px;margin-bottom:6px}
+.tb p{font-size:23px;line-height:1.4;font-weight:600;color:#3a2a26}
+.tb b{color:#A00000}
+.opt{display:flex;align-items:center;gap:16px;margin:10px 0 8px;font-size:22px;font-weight:600}
+.opt div{flex:1;background:#fff;border-radius:14px;padding:10px 14px;text-align:center}
+.opt small{display:block;font-size:18px;color:#8a7b76;font-weight:600}
+.opt em{color:#8a7b76;font-size:20px}
+.dl{margin-top:8px;font-size:23px;font-weight:700;color:#3a2a26}
+.pill{font-style:normal;display:inline-block;vertical-align:middle;margin-left:8px;background:#EAF4EA;color:#2E7D32;font-size:17px;font-weight:700;border-radius:20px;padding:3px 12px}
+.bx{display:flex;gap:14px;margin-top:8px}
+.bc{flex:1;background:#FBF3F0;border-radius:16px;padding:12px 16px}
+.fw{display:flex;gap:10px;align-items:flex-start}.fig{flex:none;width:110px;height:134px;margin-top:2px}
+.bc h4{font-size:21px;color:#A00000;font-weight:700;margin-bottom:4px}
+.bc p{font-size:19px;line-height:1.35;font-weight:500;color:#3a2a26;padding-left:16px;position:relative;margin:3px 0}
+.bc p:before{content:"+";position:absolute;left:0;color:#A00000;font-weight:700}
+.ft{position:absolute;left:0;right:0;bottom:0;height:100px;background:#A00000;color:#fff;display:flex;align-items:center;justify-content:center;gap:40px;font-size:25px;font-weight:600}
+.ft b{color:#FFD23F}
+.ft .d{width:2px;height:46px;background:rgba(255,255,255,.35)}
+</style></head><body>
+<div class="top">
+ <div class="brand">LUYỆN GIỌNG CÙNG HƯƠNG</div>
+ <div class="wave" id="w"></div>
+ <h1>Bài tập <i>về nhà</i></h1>
+ <div class="sub">Khoá Giọng nói tự tin · Buổi 1 &amp; Buổi 2</div>
+</div>
+<div class="wrap">
+ <div class="card">
+  <div class="ch"><div class="num">BUỔI<b>1</b></div><h2><small>KHAI GIẢNG</small>Hiểu giọng nói của mình</h2></div>
+  <ul>
+   <li>Quay video tự chia sẻ về bản thân trong khoảng 2 phút.</li>
+   <li>Quay video đọc lại 3 đoạn luyện đọc trên lớp:<span><em>Tiếng gọi về ăn cơm</em> · <em>Giọng nói – đòn bẩy của tư duy</em> · thơ <em>Tương tư</em></span></li>
+  </ul>
+ </div>
+ <div class="card">
+  <div class="ch"><div class="num">BUỔI<b>2</b></div><h2><small>LÀM CHỦ HƠI THỞ</small>Hơi thở</h2></div>
+  <ul>
+   <li class="br">Luyện hơi mỗi ngày: <i class="pill">Tự luyện mỗi ngày · không cần quay video</i>
+    <div class="bx"><div class="bc"><div class="fw"><svg viewBox="0 0 172 210" class="fig"><path d="M 66 70 C 52 74 48 90 48 112 L 50 205 L 112 205 C 134 190 134 150 120 124 C 112 108 112 90 104 80 C 98 72 92 70 88 70 L 88 62 L 70 62 Z" fill="#F6D7C3" stroke="#C89C86" stroke-width="2" stroke-linejoin="round"/><circle cx="80" cy="38" r="24" fill="#F6D7C3" stroke="#C89C86" stroke-width="2"/><path d="M 103 34 L 110 42 L 103 44" fill="#F6D7C3" stroke="#C89C86" stroke-width="2" stroke-linejoin="round"/><path d="M 58 30 C 56 10 84 4 98 16 C 90 18 74 18 66 34 Z" fill="#7A3B2A"/><ellipse cx="80" cy="104" rx="20" ry="20" fill="#E39A9A"/><path d="M 54 134 Q 80 140 108 134" stroke="#A00000" stroke-width="4" fill="none" stroke-linecap="round"/><line x1="80" y1="118" x2="80" y2="139" stroke="#A00000" stroke-width="3" stroke-linecap="round"/><polygon points="80,146 75,137 85,137" fill="#A00000"/><line x1="150" y1="50" x2="120" y2="50" stroke="#A00000" stroke-width="3" stroke-linecap="round"/><polygon points="112,50 123,44 123,56" fill="#A00000"/><line x1="140" y1="170" x2="158" y2="170" stroke="#C8A000" stroke-width="4" stroke-linecap="round"/><polygon points="166,170 155,164 155,176" fill="#C8A000"/></svg><div><h4>⬆ Hít vào · phình bụng</h4><p>Không có tạp âm.</p><p>Hơi nhanh và mạnh, đẩy nhanh xuống bụng.</p><p>Nén lại từ 3 – 5 giây.</p><p>Vai và người không chuyển động.</p></div></div></div>
+    <div class="bc"><div class="fw"><svg viewBox="0 0 172 210" class="fig"><path d="M 66 70 C 52 74 48 90 48 112 L 50 205 L 112 205 C 106 190 106 150 106 124 C 112 108 112 90 104 80 C 98 72 92 70 88 70 L 88 62 L 70 62 Z" fill="#F6D7C3" stroke="#C89C86" stroke-width="2" stroke-linejoin="round"/><circle cx="80" cy="38" r="24" fill="#F6D7C3" stroke="#C89C86" stroke-width="2"/><path d="M 103 34 L 110 42 L 103 44" fill="#F6D7C3" stroke="#C89C86" stroke-width="2" stroke-linejoin="round"/><path d="M 58 30 C 56 10 84 4 98 16 C 90 18 74 18 66 34 Z" fill="#7A3B2A"/><ellipse cx="80" cy="104" rx="15" ry="16" fill="#E39A9A"/><path d="M 54 132 Q 80 108 106 132" stroke="#A00000" stroke-width="4" fill="none" stroke-linecap="round"/><line x1="80" y1="142" x2="80" y2="123" stroke="#A00000" stroke-width="3" stroke-linecap="round"/><polygon points="80,116 75,125 85,125" fill="#A00000"/><line x1="114" y1="50" x2="144" y2="50" stroke="#A00000" stroke-width="3" stroke-linecap="round"/><polygon points="152,50 141,44 141,56" fill="#A00000"/><line x1="150" y1="170" x2="126" y2="170" stroke="#C8A000" stroke-width="4" stroke-linecap="round"/><polygon points="118,170 129,164 129,176" fill="#C8A000"/></svg><div><h4>⬇ Thở ra · hóp bụng</h4><p>Duy nhất qua cửa miệng, hơi tạo tiếng xì đều (qua kẽ răng).</p><p>Tiếng xì giữ đều đặn đến khi hết hơi.</p><p>Bụng xẹp dần.</p></div></div></div></div></li>
+   <li class="br">Bài tập đếm số: <i class="pill">Tự luyện mỗi ngày · không cần quay video</i><span>Đếm từ 1 đến số cao nhất có thể, tăng dần số đếm sau mỗi ngày.</span></li>
+   <li>Quay video đọc bài đã luyện trên lớp:<span><em>Bài đọc luyện hơi</em></span></li>
+  </ul>
+ </div>
+</div>
+<div class="tb"><div class="tbh">📢 THÔNG BÁO · BÀI ĐỌC HẰNG NGÀY</div>
+<p>Ngoài bài tập về nhà của các buổi học, <b>mỗi ngày</b> mọi người tự chọn <b>một bài đọc bất kỳ</b> có độ dài <b>khoảng 5 phút</b> (ngoài giáo trình), đọc và nộp vào <b>nhóm Zalo lớp</b>.</p><div class="dl">⏰ Hạn nộp: trước <b>0h sáng hôm sau</b></div>
+
+</div>
+<div class="ft"><span>📩 Nộp video vào <b>nhóm Zalo lớp</b></span><div class="d"></div><span>⏰ Trước <b>buổi học ngày hôm sau</b></span></div>
+<script>const w=document.getElementById('w');[10,20,32,18,40,26,14,34,46,22,12,30,18,26,12].forEach(h=>{const i=document.createElement('i');i.style.height=h+'px';w.appendChild(i)})</script>
+</body></html>

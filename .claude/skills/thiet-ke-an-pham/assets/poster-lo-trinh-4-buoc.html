@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Montserrat,sans-serif;color:#2B1714;
+background:linear-gradient(160deg,#FFF7F3,#FBE7E2 55%,#F6D7D0);position:relative}
+.hd{position:relative;height:400px;background:linear-gradient(150deg,#B3171B 0%,#7A1414 70%,#5C0C0C 100%);padding:58px 64px 0;color:#fff;overflow:hidden}
+.hd:before{content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,199,92,.22),transparent 65%)}
+.brand{font-size:19px;font-weight:700;letter-spacing:6px;color:#F2C75C}
+.brand span{display:inline-block;width:46px;height:2px;background:#F2C75C;vertical-align:middle;margin-left:14px}
+h1{font-family:Montserrat,sans-serif;font-weight:700;font-size:70px;line-height:1.08;margin-top:22px}
+h1 em{font-style:normal;color:#F2C75C}
+.sub{margin-top:18px;font-size:23px;line-height:1.45;color:#F8E3DC;width:600px}
+.sub b{color:#fff}
+.photo{position:absolute;right:-40px;bottom:150px;width:470px;height:800px;background:url(huong.png) 50% 0/auto 100% no-repeat;z-index:3;
+-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.steps{position:absolute;left:64px;top:446px;width:640px;z-index:4}
+.line{position:absolute;left:43px;top:40px;bottom:60px;width:4px;background:repeating-linear-gradient(#C8961E 0 12px,transparent 12px 20px)}
+.st{position:relative;display:flex;gap:22px;align-items:center;margin-bottom:34px}
+.ic{flex:none;width:90px;height:90px;border-radius:50%;background:#A31D1D;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(122,20,20,.28);border:5px solid #fff;position:relative}
+.ic svg{width:42px;height:42px;stroke:#F2C75C;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ic i{position:absolute;top:-8px;right:-10px;width:34px;height:34px;border-radius:50%;background:#F2C75C;color:#7A1414;font-style:normal;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;border:3px solid #fff}
+.card{flex:1;background:#fff;border-radius:22px;padding:20px 26px;box-shadow:0 10px 28px rgba(122,20,20,.12);border-left:6px solid #A31D1D}
+.card small{display:block;font-size:15px;font-weight:800;letter-spacing:3px;color:#C8961E}
+.card h3{font-family:Montserrat,sans-serif;font-size:29px;color:#7A1414;margin:3px 0 6px;line-height:1.2}
+.card p{font-size:19px;line-height:1.45;color:#4A3430}
+.st.last .ic{background:linear-gradient(145deg,#E0B24A,#C8961E)}
+.st.last .ic svg{stroke:#fff}
+.st.last .card{background:linear-gradient(120deg,#7A1414,#A31D1D);border-left-color:#F2C75C}
+.st.last .card h3{color:#F2C75C}.st.last .card p{color:#FBE7E2}.st.last .card small{color:#F2C75C}
+.cta{position:absolute;left:0;right:0;bottom:0;height:150px;background:#5C0C0C;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 64px;color:#fff}
+.cta:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#C8961E,#F2C75C,#C8961E)}
+.cta .l{font-family:Montserrat,sans-serif;font-size:33px;font-weight:700;line-height:1.25}
+.cta .l span{color:#F2C75C}
+.cta .l small{display:block;font-family:Montserrat;font-size:18px;font-weight:500;color:#F0CFC6;margin-top:6px}
+.btn{background:#F2C75C;color:#5C0C0C;border-radius:60px;padding:16px 30px;text-align:center;font-weight:800;font-size:18px;letter-spacing:1px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.btn b{display:block;font-size:30px;letter-spacing:1px;margin-top:2px}
+.name{position:absolute;right:56px;bottom:178px;z-index:6;background:#fff;border-radius:14px;padding:10px 20px;box-shadow:0 8px 22px rgba(122,20,20,.2);text-align:center}
+.name b{font-family:Montserrat,sans-serif;font-size:24px;color:#7A1414;display:block}
+.name span{font-size:14px;font-weight:600;color:#8A6A62;letter-spacing:1px}
+</style></head><body>
+<div class="hd">
+ <div class="brand">LUYỆN GIỌNG CÙNG HƯƠNG<span></span></div>
+ <h1>Chỉ <em>4 bước</em> để có<br>giọng nói tự tin</h1>
+ <p class="sub">Lộ trình tham gia <b>Lớp Giọng nói tự tin</b> – đơn giản, rõ ràng, bắt đầu được ngay hôm nay.</p>
+</div>
+<div class="photo"></div>
+<div class="steps"><div class="line"></div>
+ <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg><i>1</i></div>
+  <div class="card"><small>BƯỚC 1</small><h3>Gửi Hương 1 đoạn ghi âm ngắn</h3><p>Để nhận diện giọng nói và tư vấn lộ trình cải thiện trong khóa học</p></div></div>
+ <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01"/></svg><i>2</i></div>
+  <div class="card"><small>BƯỚC 2</small><h3>Giải đáp thắc mắc</h3><p>Hương trả lời thêm mọi câu hỏi của bạn về khóa học</p></div></div>
+ <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 11l2 2 4-4"/></svg><i>3</i></div>
+  <div class="card"><small>BƯỚC 3</small><h3>Đóng học phí &amp; vào nhóm lớp</h3><p>Sẵn sàng tham gia lớp cùng các bạn học viên</p></div></div>
+ <div class="st last"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg><i>4</i></div>
+  <div class="card"><small>BƯỚC 4</small><h3>Chuyển đổi giọng nói</h3><p>Có <b style="color:#fff">Giọng nói tự tin</b> cùng Hương</p></div></div>
+</div>
+<div class="name"><b>Ms. Ngọc Hương</b><span>GIẢNG VIÊN LUYỆN GIỌNG</span></div>
+<div class="cta"><div class="l">Bắt đầu ngay từ <span>Bước 1</span><small>Nhắn Hương qua Zalo và gửi đoạn ghi âm của bạn</small></div>
+ <div class="btn">ZALO<b>035.7676.259</b></div></div>
+</body></html>
